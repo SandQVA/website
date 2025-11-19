@@ -38,14 +38,14 @@ export default function Header() {
                   About Us
                 </Link>
               </li> */}
-              <li>
+              {/* <li>
                 <Link
                   href="/blog"
                   className="flex items-center px-2 py-1 text-gray-200 transition hover:text-indigo-500 lg:px-3"
                 >
                   {t('nav.blog')}
                 </Link>
-              </li>
+              </li> */}
               <li>
                 <Link
                   href="/contact"
