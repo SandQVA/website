@@ -22,7 +22,7 @@ function pickRandomPosts<T>(posts: T[], count: number) {
 export default function RelatedPosts({
   currentSlug,
   category,
-  locale = 'fr',
+  locale = 'en',
 }: RelatedPostsProps) {
   if (!category) {
     return null;

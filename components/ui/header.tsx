@@ -88,7 +88,6 @@ export default function Header() {
                   </Link>
                 </li>
               </Dropdown> */}
-              <LanguageSwitcher />
             </ul>
           </nav>
 

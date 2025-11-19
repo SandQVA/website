@@ -9,7 +9,7 @@ import Cta from '@/components/cta';
 
 export async function generateStaticParams() {
   // Generate params for all locales
-  const locales = ['en', 'fr'];
+  const locales = ['en'];
   const allParams: { locale: string; slug: string }[] = [];
 
   for (const locale of locales) {
