@@ -19,8 +19,8 @@ export default async function Home({
     <>
       <PageIllustration multiple />
       <Hero />
-      {/* <Timeline />
-      <LatestPosts locale={locale} /> */}
+      <Timeline />
+      <LatestPosts locale={locale} />
       {/* <Workflows />
       <Features />
       <SplitCarousel />
