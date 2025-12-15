@@ -12,5 +12,5 @@ const nextConfig = {
   // Optionally, add any other Next.js config below
 };
 
-module.exports = withNextIntl(withMDX(nextConfig));
+module.exports = withMDX(withNextIntl(nextConfig));
 /* eslint-enable  @typescript-eslint/no-require-imports */
