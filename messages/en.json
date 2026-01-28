@@ -1,8 +1,8 @@
 {
   "HeroHome": {
-    "title": "Sandrine Berger",
-    "subtitle": "Under maintenance",
-    "tagline": "Please come back in a few days.",
+    "title": "Full Track Dev",
+    "subtitle": "An humble Fullstack Software Engineer driving racing cars on tracks.",
+    "tagline": "And who gets shit done for you.",
     "contactButton": "Contact"
   },
   "HeroAbout": {
@@ -202,7 +202,7 @@
       "github": "Nicolas Hermet on GitHub, web projects",
       "youtube": "Nicolas Hermet on YouTube, tech talks & videos"
     },
-    "copyright": "© {year} Sandrine Berger\nAll rights reserved."
+    "copyright": "© {year} Nicolas Hermet\nAll rights reserved."
   },
   "Contact": {
     "title": "Contact Me",
